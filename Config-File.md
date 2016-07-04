@@ -32,3 +32,24 @@ Steps to find the file (Windows):
 | divMax | Maximum value of division exercises | 25 | Integer |
 | subNeg | Enable/disable negative results in subtraction exercises | true | true, false |
 | divComma | Enable/disable comma results in division exercises | false | true, false |
+
+## Example
+The default configuration file looks like this:
+```
+{
+    "add": true,
+    "sub": true,
+    "mul": true,
+    "div": true,
+    "addMin": 1,
+    "addMax": 1000,
+    "subMin": 1,
+    "subMax": 1000,
+    "mulMin": 0,
+    "mulMax": 25,
+    "divMin": 1,
+    "divMax": 25,
+    "subNeg": true,
+    "divComma": false
+}
+```
