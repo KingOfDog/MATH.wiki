@@ -1,0 +1,113 @@
+In the statistics you can see - of course - your stats.
+
+== What are the statistics? ==
+The statistics are a few values which increments automatically when you solve exercises. This values are the number of solved exercises and the number of correct given solutions.
+
+The programm also generates a mark which displays your skill level in the mental arithmetics.
+
+== How the programm generates the mark? ==
+The mark points is generated with this code:
+
+<code>double markPoints = exercisesSolvedCorrect / exercisesSolved * 15;</code>
+
+This code means:
+
+<blockquote>The number of correct solved exercises is divided with the total number of solved exercises and is multiplicated with 15 (because 15 is the maximum mark point count.</blockquote>
+
+This part of the application takes places in the <code>Stats.java</code>.
+
+From this base the programm gets a mark in the <code>Marks.java</code>.
+
+=== List of German marks and their translation in English ===
+{| class="wikitable"
+! Points
+! German
+! Number
+! Letter
+! English
+|-
+| 15
+| Sehr gut plus
+| 1+
+| A+
+| rowspan="3" | Excellent
+|-
+| 14
+| Sehr gut
+| 1
+| A
+|-
+| 13
+| Sehr gut minus
+| 1-
+| A-
+|-
+| 12
+| Gut plus
+| 2+
+| B+
+| rowspan="3" | Good
+|-
+| 11
+| Gut
+| 2
+| B
+|-
+| 10
+| Gut minus
+| 2-
+| B-
+|-
+| 9
+| Befriedigend plus
+| 3+
+| C+
+| rowspan="3" | Average
+|-
+| 8
+| Befriedigend
+| 3
+| C
+|-
+| 7
+| Befriedigend minus
+| 3-
+| C-
+|-
+| 6
+| Ausreichend plus
+| 4+
+| D+
+| rowspan="3" | Below average
+|-
+| 5
+| Ausreichend
+| 4
+| D
+|-
+| 4
+| Ausreichend minus
+| 4-
+| D-
+|-
+| 3
+| Mangelhaft plus
+| 5+
+| F
+| rowspan="4" | Failure
+|-
+| 2
+| Mangelhaft
+| 5
+| F
+|-
+| 1
+| Mangelhaft minus
+| 5-
+| F
+|-
+| 0
+| Ungenügend
+| 6
+| F
+|}
