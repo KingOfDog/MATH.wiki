@@ -1,4 +1,4 @@
-In the settings menu the values from the [Configuration File](https://github.com/KingOfDog/Kopfrechen-Trainer/wiki/Config-File) can be edited.
+The settings, which can be reached from the settings wheel in the main menu, contains the current configuration to find in the [config file](https://github.com/KingOfDog/Mental-Arithmetic-Trainer-Math-Game/wiki/Config-File). Here the values also can be changed and saved. The changes appear instantly after a save without any restart of the app.
 
 ## Description
 ![Screen picture of the settings menu](http://i.imgur.com/Q1eaD7G.png)
