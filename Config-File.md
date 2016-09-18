@@ -3,6 +3,7 @@ The Config-File contains [settings](https://github.com/KingOfDog/Kopfrechen-Trai
 * defining of minimal and maximum value of each exercise type (addition, subtraction, etc.)
 * allow or forbid negative results in subtraction exercises
 * allow or forbid comma results in division exercises
+* selection of the language
 
 ## Location of the file
 
@@ -10,7 +11,7 @@ Steps to find the file (Windows):
 
 1. Press `Windows` and `E`
 2. Go to your user's folder
-3. If you ever started the application there should appear a folder named "Kopfrechen Trainer"
+3. If you ever started the application there should appear a folder named "Kopfrechen Trainer" (Mental Arithmetic Trainer)
 4. Open this folder
 5. You should see a "settings.txt". This is the config file
 
@@ -32,6 +33,7 @@ Steps to find the file (Windows):
 | divMax | Maximum value of division exercises | 25 | Integer |
 | subNeg | Enable/disable negative results in subtraction exercises | true | true, false |
 | divComma | Enable/disable comma results in division exercises | false | true, false |
+| lang | Select your language | en_US | de_DE, fr_FR, en_US |
 
 ## Example
 The default configuration file looks like this:
@@ -50,6 +52,7 @@ The default configuration file looks like this:
     "divMin": 1,
     "divMax": 25,
     "subNeg": true,
-    "divComma": false
+    "divComma": false,
+    "lang": "de_DE"
 }
 ```
